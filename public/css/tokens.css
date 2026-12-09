@@ -5,6 +5,7 @@
   --muted: #a0a0a6;
   --text: #F2F2F0;
   --radius: 3px;
+  --content-max-width: 1280px;
 
   --font-heading: "Barlow Condensed", sans-serif;
   --font-body: "Barlow", sans-serif;
