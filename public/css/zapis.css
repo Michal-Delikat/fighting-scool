@@ -77,6 +77,8 @@
 .zapis__field label,
 .zapis__field-label {
   font-size: var(--fs-body);
+  text-transform: uppercase;
+  letter-spacing: .03em;
 }
 
 .zapis__form input[type="text"],

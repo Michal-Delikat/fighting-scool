@@ -30,6 +30,11 @@
   font-size: var(--fs-body);
 }
 
+.grafik__filter-label {
+  text-transform: uppercase;
+  letter-spacing: .03em;
+}
+
 .grafik__chips {
   display: flex;
   flex-wrap: wrap;
