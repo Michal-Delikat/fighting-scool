@@ -62,6 +62,12 @@
   gap: 16px;
 }
 
+.zapis__form-intro {
+  margin: 0;
+  font-size: var(--fs-body);
+  line-height: 1.6;
+}
+
 .zapis__field {
   display: flex;
   flex-direction: column;
@@ -92,7 +98,7 @@
 .zapis__form select:focus-visible,
 .zapis__form .btn:focus-visible,
 .zapis__grafik-link:focus-visible,
-.zapis__phone a:focus-visible,
+.zapis__phone:focus-visible,
 .zapis__select:focus-visible {
   outline: 2px solid var(--bg);
   outline-offset: 2px;
@@ -183,19 +189,14 @@
 }
 
 .zapis__consent {
-  display: flex;
-  align-items: flex-start;
-  gap: 10px;
+  margin: 0;
   font-size: var(--fs-body);
   line-height: 1.5;
 }
 
-.zapis__consent input {
-  flex: 0 0 auto;
-  width: 20px;
-  height: 20px;
-  margin-top: 2px;
-  accent-color: var(--accent);
+.zapis__consent a {
+  color: var(--accent);
+  text-decoration: underline;
 }
 
 .zapis__form .btn {
@@ -214,11 +215,6 @@
 }
 
 .zapis__phone {
-  margin: 16px 0 0;
-  font-size: var(--fs-body);
-}
-
-.zapis__phone a {
   color: var(--accent);
 }
 
@@ -326,5 +322,9 @@
 
   .zapis__faq-item p {
     font-size: var(--fs-body);
+  }
+
+  .zapis__form .btn {
+    max-width: 320px;
   }
 }
