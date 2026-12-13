@@ -242,7 +242,7 @@
   position: relative;
   padding: 16px 32px 16px 0;
   font-weight: var(--fw-bold);
-  font-size: var(--fs-body);
+  font-size: var(--fs-lg);
   line-height: 1.4;
   list-style: none;
   cursor: pointer;
@@ -316,14 +316,6 @@
     aspect-ratio: 3 / 4;
     height: auto;
     object-fit: cover;
-  }
-
-  .zapis__faq-item summary {
-    font-size: var(--fs-lg);
-  }
-
-  .zapis__faq-item p {
-    font-size: var(--fs-body);
   }
 
   .zapis__form .btn {
