@@ -183,8 +183,6 @@
   height: 2px;
   margin: -1px 0 0 -12px;
   background: var(--text);
-  transition: translate 0.2s ease, rotate 0.2s ease, opacity 0.1s ease;
-  transition-delay: 0.2s, 0s, 0s;
 }
 
 .menu-toggle__bar:nth-child(1) {
@@ -198,18 +196,15 @@
 .menu-toggle[aria-expanded="true"] .menu-toggle__bar:nth-child(1) {
   translate: 0 0;
   rotate: 45deg;
-  transition-delay: 0s, 0.2s, 0s;
 }
 
 .menu-toggle[aria-expanded="true"] .menu-toggle__bar:nth-child(2) {
   opacity: 0;
-  transition-delay: 0s, 0s, 0s;
 }
 
 .menu-toggle[aria-expanded="true"] .menu-toggle__bar:nth-child(3) {
   translate: 0 0;
   rotate: -45deg;
-  transition-delay: 0s, 0.2s, 0s;
 }
 
 .site-logo:focus-visible,

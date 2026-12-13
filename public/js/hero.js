@@ -106,6 +106,11 @@
       }
     });
 
+    var logo = document.querySelector('.site-logo');
+    if (logo) {
+      logo.addEventListener('click', closeMenu);
+    }
+
     document.addEventListener('keydown', function (event) {
       if (event.key === 'Escape') {
         closeMenu();
