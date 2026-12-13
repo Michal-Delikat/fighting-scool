@@ -27,20 +27,16 @@
 }
 
 .site-footer__logo {
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  flex: 0 0 auto;
-  width: 96px;
-  height: 96px;
-  border: 1px solid var(--text);
+  display: block;
+  width: 140px;
   color: var(--text);
-  font-family: var(--font-heading);
-  font-weight: var(--fw-bold);
-  font-size: var(--fs-lg);
-  line-height: 1;
-  text-transform: uppercase;
   text-decoration: none;
+}
+
+.site-footer__logo img {
+  display: block;
+  width: 100%;
+  height: auto;
 }
 
 .site-footer__desc {
@@ -194,8 +190,7 @@
   }
 
   .site-footer__logo {
-    width: 120px;
-    height: 120px;
+    width: 160px;
   }
 
   .site-footer__legal {

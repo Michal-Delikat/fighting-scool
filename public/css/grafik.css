@@ -142,7 +142,7 @@
 
 .grafik__footnote a {
   color: var(--text);
-  text-decoration: none;
+  text-decoration: underline;
 }
 
 .grafik__footnote a:hover {

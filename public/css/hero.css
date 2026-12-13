@@ -96,6 +96,12 @@
   text-decoration: none;
 }
 
+.site-logo img {
+  display: block;
+  width: auto;
+  height: 28px;
+}
+
 .site-nav {
   display: none;
 }
@@ -236,6 +242,10 @@
     display: flex;
     align-items: center;
     height: 56px;
+  }
+
+  .site-logo img {
+    height: 36px;
   }
 
   .site-nav {
